@@ -74,7 +74,7 @@ We evaluate seven pretrained configurations across four families using both thei
 
 - **UniME-V2 (2B/7B).** Starting from the released weights, we add DoRA adapters ($r=16$) to the language decoder's attention projections and feed-forward down-projections. We freeze the visual encoder, the visual merger, and the remaining pretrained parameters. For each training query, a frozen Qwen2.5-VL-7B-Instruct teacher scores one positive and eight hard negatives from the target-language lexicon offline. We train the student to match the teacher's distribution over these nine candidates using symmetric KL divergence with $\tau=0.02$.
 
-For **PHOCNet**, We train the author-linked PyTorch implementation from scratch, retaining its convolutional, spatial pyramid pooling, and fully connected structure while extending the output to Chinese, English, and Spanish PHOC heads with 5,224, 604, and 702 attributes, respectively. For each image, a randomly selected target-language head is supervised by the corresponding semantic category's PHOC code using mean binary cross-entropy over attributes; retrieval compares the predicted attributes with target-language lexicon codes by cosine similarity.
+For **PHOCNet**, we train the PyTorch implementation linked by the original authors from scratch. We retain its convolutional layers, spatial pyramid pooling, and fully connected layers, while introducing separate PHOC output heads for Chinese, English, and Spanish with 5,224, 604, and 702 attributes, respectively.
 
 
 ## Contact
