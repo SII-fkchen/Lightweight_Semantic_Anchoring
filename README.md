@@ -1,9 +1,9 @@
 <div align="center">
-  <h2><b>Lightweight Semantic Anchoring for Fixed-Lexicon Cross-Script Handwritten Word Retrieval</b></h2>
+  <h2><b>LiSA: Lightweight Semantic Anchoring for Fixed-Lexicon Cross-Script Handwritten Word Retrieval</b></h2>
 </div>
 
 ## Overview
-This is the official implementation of the core architecture presented in the paper "Lightweight Semantic Anchoring for Fixed-Lexicon Cross-Script Handwritten Word Retrieval," provided to facilitate reproducibility during the peer-review process.
+This is the official implementation of the core architecture presented in the paper "LiSA: Lightweight Semantic Anchoring for Fixed-Lexicon Cross-Script Handwritten Word Retrieval," provided to facilitate reproducibility during the peer-review process.
 
 This repository contains the core source code, further details on baseline-adapted training, and relevant licensing information. Upon acceptance, we will publicly release the full implementation, including the trained model weights and the code for data preprocessing and dataset construction.
 
